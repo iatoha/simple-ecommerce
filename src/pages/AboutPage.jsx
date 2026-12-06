@@ -70,7 +70,7 @@ export default function AboutPage() {
 
             <div className="overflow-hidden rounded-2xl border border-base-300 bg-base-100">
               <img
-                src="/images/hero-2.jpg"
+                src={`${import.meta.env.BASE_URL}images/hero-2.jpg`}
                 alt="Menzhub menswear tailoring flat-lay"
                 className="aspect-[16/11] w-full object-cover"
               />

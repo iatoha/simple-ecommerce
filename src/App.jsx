@@ -5,7 +5,7 @@ import AppRoutes from './routes/AppRoutes';
 export default function App() {
   return (
     <CartProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/simple-ecommerce">
         <AppRoutes />
       </BrowserRouter>
     </CartProvider>
