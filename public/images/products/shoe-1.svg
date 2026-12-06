@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720" role="img" aria-label="sh1">
+  <defs>
+    <linearGradient id="bg-sh1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8F5EE"/>
+      <stop offset="100%" stop-color="#EDE6D8"/>
+    </linearGradient>
+    <radialGradient id="spot-sh1" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F4F2EC" stop-opacity="0.16"/>
+    </radialGradient>
+    <filter id="shadow-sh1" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#171717" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg-sh1)"/>
+  <circle cx="300" cy="330" r="240" fill="url(#spot-sh1)"/>
+  <ellipse cx="300" cy="595" rx="145" ry="18" fill="#171717" opacity="0.08"/>
+  <g filter="url(#shadow-sh1)">
+    
+    <path d="M142 328 Q175 360 220 335 Q255 305 292 332 L392 406 Q468 418 474 462 H128 Q122 385 142 328 Z" fill="#F4F2EC" stroke="#c1bfb9" stroke-width="2.5"/>
+    <path d="M126 462 H476 Q476 492 454 494 H140 Q126 492 126 462 Z" fill="#FFFFFF" stroke="#D6CFC2" stroke-width="2"/>
+    <line x1="274" y1="340" x2="314" y2="326" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <line x1="296" y1="358" x2="334" y2="344" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <line x1="318" y1="376" x2="354" y2="362" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <path d="M210 426 Q295 398 370 434" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720" role="img" aria-label="sh2">
+  <defs>
+    <linearGradient id="bg-sh2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8F5EE"/>
+      <stop offset="100%" stop-color="#EDE6D8"/>
+    </linearGradient>
+    <radialGradient id="spot-sh2" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#5C4033" stop-opacity="0.16"/>
+    </radialGradient>
+    <filter id="shadow-sh2" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#171717" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg-sh2)"/>
+  <circle cx="300" cy="330" r="240" fill="url(#spot-sh2)"/>
+  <ellipse cx="300" cy="595" rx="145" ry="18" fill="#171717" opacity="0.08"/>
+  <g filter="url(#shadow-sh2)">
+    
+      <path d="M178 210 H305 L322 390 Q360 415 452 430 Q482 442 478 478 H155 L178 210 Z" fill="#5C4033" stroke="#290d00" stroke-width="2.5"/>
+      <rect x="206" y="232" width="44" height="106" rx="20" fill="#290d00" opacity="0.65"/>
+      <path d="M150 478 H482 V506 H312 V494 H238 V506 H150 Z" fill="#1F1D1B"/>
+      <path d="M178 210 H305" stroke="#806457" stroke-width="4"/>
+    
+  </g>
+</svg>
